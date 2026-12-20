@@ -1,0 +1,27 @@
+.container {
+  width: 50%;
+  justify-self: center;
+  margin: 20px 0;
+  padding: 6px;
+  display: flex;
+  justify-content: space-around;
+  & input {
+    width: 60%;
+    padding: 12px 6px;
+    height: 25px;
+    line-height: 25px;
+    font-size: 1rem;
+    border-radius: 6px;
+    outline: none;
+    border: none;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  }
+  & select {
+    width: calc(40% - 24px);
+    border: none;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 6px;
+    outline: none;
+    padding: 12px 6px;
+  }
+}

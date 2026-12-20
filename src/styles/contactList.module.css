@@ -1,0 +1,67 @@
+.title {
+  justify-self: left;
+  color: #006eff;
+  margin: 24px 0;
+  padding: 8px;
+}
+.contactsList {
+  padding: 32px 0;
+  display: flex;
+  width: 100%;
+  font-size: 2rem;
+  text-align: center;
+  flex-direction: column;
+  margin-top: 32px;
+  gap: 15px;
+  background-color: #e2e3e449;
+  border-radius: 12px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.164);
+}
+.contactsList .item {
+  display: grid;
+  margin: 15px;
+  grid-template-columns: 1fr 1fr 1.5fr 1fr 0.3fr;
+  grid-template-rows: 100%;
+  justify-items: center;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.192);
+  box-shadow: 0 0 2.5px rgba(0, 102, 255, 0.521);
+  background-color: rgba(149, 198, 238, 0.137);
+  padding: 12px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+.contactsList button {
+  width: 25%;
+  padding: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.212);
+  background-color: #006eff9a;
+  color: rgb(5, 31, 54);
+  font-weight: bold;
+  font-size: 0.8rem;
+  border-radius: 999999px;
+}
+.Group_Delete {
+  width: 30%;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 5px;
+  flex-direction: row-reverse;
+  & button {
+    width: max-content;
+    padding: 4px 8px;
+    margin-left: 15px;
+    background-color: rgba(243, 124, 124, 0.411);
+  }
+}
+.btn_container {
+  width: 100%;
+  & button {
+    margin: 0 5px;
+    background-color: burlywood;
+  }
+}
